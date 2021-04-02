@@ -5,7 +5,6 @@
 1. Set the custom field "switch" to `enable-out-of-stock`
 1. Add the Waiting list shortcode to the DroptTop’s page
 
-
 ### 1 - Create the Contact Form 7 
 
 - Create the form with the fields you need, and the integration with Flamingo
