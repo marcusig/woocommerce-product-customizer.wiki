@@ -1,5 +1,12 @@
 ## Steps: 
 
+**Requirements:**
+
+- pc-waiting-list-integration plugin
+- MKL Flip plugin: https://github.com/marcusig/mkl-flip
+
+## Steps: 
+
 1. Create the Contact Form 7
 1. Create a page to hold the Waiting list information 
 1. Set the custom field "switch" to `enable-out-of-stock`
